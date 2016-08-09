@@ -25,4 +25,6 @@ This sets Google DNS server as the default DNS queries resolver. This is because
 This option determines how fast the VPN client will send packets to the VPN server. The higher the value here, the slower the VPN connection will be
 
 ## Maximum Transmission Unit (MTU)
-MTU represents the maximum size of packet that can be transferred to the VPN server [See More](https://en.wikipedia.org/wiki/Maximum_transmission_unit). The MTU for Netloop VPN servers is 1420. If your network has lower MTU or a higher MTU, you should adjust this value to match that.
+MTU represents the maximum size of packet that can be transferred to the VPN server [See More..](https://en.wikipedia.org/wiki/Maximum_transmission_unit). 
+
+The MTU for Netloop VPN servers is 1420. If your network has lower MTU or a higher MTU, you should adjust this value to match that.
