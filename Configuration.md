@@ -19,4 +19,10 @@ This option determines whether your will be notified when the VPN disconnects. T
 This option lets the VPN automatically start connecting to the VPN server whenever there is an active internet connection. The auto-connect will be triggered either over WiFi or Mobile data connection.
 
 ## Use Google DNS
-This sets Google DNS server as the default DNS queries resolver. This is because a lot of DNS servers have proven to be unreliable.
+This sets Google DNS server as the default DNS queries resolver. This is because a lot of DNS servers used ISPs are not very reliable.
+
+## Packet Transfer Interval
+This option determines how fast the VPN client will send packets to the VPN server. The higher the value here, the slower the VPN connection will be
+
+## Maximum Transmission Unit (MTU)
+MTU represents the maximum size of packet that can be transferred to the VPN server [See More](https://en.wikipedia.org/wiki/Maximum_transmission_unit). The MTU for Netloop VPN servers is 1420. If your network has lower MTU or a higher MTU, you should adjust this value to match that.
