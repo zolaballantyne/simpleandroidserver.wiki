@@ -19,4 +19,5 @@ This option only affects users from Android 5.0 upwards. There are only two valu
 Due to the VPN implementation on Android 5.0 and upwards, connecting to a hotspot with VPN running causes the devices connected to it to disconnect every hour.
 
 `Safe Mode` lets you connect to a hotspot using the standard mode of connection and may disconnect every hour
-`Beta Mode` 
+
+`Beta Mode` lets you use an experimental method to connect to the hotspot. This fixes the limitation on Android 5.0 and greater devices and extends hotspot connection on them indefinitely but it sometimes adversely affects the hotspot on some devices and causes it to stop working unless stock firmware is installed.
