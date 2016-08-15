@@ -15,24 +15,26 @@ Use `Choose Tweak Type` to choose the different modes that are available.
 
 ### Injection:
 This creates a HTTP Header (Injection Header) and sends it to the VPN server before any other request is sent to the VPN server. 
+
 This uses the options below to modify the Injection Header:
-##### `Reverse Proxy`:
+* `Reverse Proxy`:
 This routes your HTTP requests to the VPN server through a reverse proxy server ([What is a Reverse Proxy?](https://en.wikipedia.org/wiki/Reverse_proxy)).
-
 Activating `Reverse Proxy` overrides the Proxy Server previously set in `Proxy Settings`
-
 This is only currently available on injection mode. 
 
-##### `Injection Method`:
+* `Injection Method`:
 The HTTP Method of the Injection Header.
 
-##### `Injection URL`:
+* `Injection URL`:
 The URL of the Injection Header.
 
-##### `Injection Host`:
+* `Injection Host`:
 The Host of the Injection Header.
 
-##### `Injection Line`
+* `Injection Line`:
 This represents the newline at the end of the of HTTP headers. The number of Enter keys pressed represents the number of newlines(\r\n) added at the end of the injection header.
 
+### Host Replacement:
+In this mode, an header being sent to the VPN Server will have it's host replaced with the host available in `Injection Host`.
+* `Injection Host`: Host for the HTTP header being sent to the VPN server.
 
