@@ -19,7 +19,7 @@ This creates a HTTP Header (Injection Header) and sends it to the VPN server bef
 This uses the options below to modify the Injection Header:
 * `Reverse Proxy`:
 This routes your HTTP requests to the VPN server through a reverse proxy server ([What is a Reverse Proxy?](https://en.wikipedia.org/wiki/Reverse_proxy)).
-Activating `Reverse Proxy` overrides the Proxy Server previously set in `Proxy Settings`
+Activating `Reverse Proxy` overrides the Proxy Server previously set in `Proxy Settings`.
 This is only currently available on injection mode. 
 
 * `Injection Method`:
