@@ -5,15 +5,15 @@ For instance: if device A has it's hotspot running and also has Netloop VPN runn
 
 This feature is only available for rooted android devices.
 
-## How to Use
+### How to Use
 To use this feature, Click `Prepare Hostpot to VPN` and then click `Link hotspot to VPN`. You can then put on your hotspot and connect devices and put on the VPN.
 
 For devices running android Lollipop (5.0.0) or higher, in some cases, you **MUST** put on the hotspot and connect devices before putting on the VPN otherwise you will not be able to connect devices to the hotspot.
 
-## Configuration
+### Configuration
 An explanation of each configuration option means and how it affects the performance of the `Hotspot to VPN` feature.
 
-## Hotspot Mode
+### Hotspot Mode
 This option only affects users from Android 5.0 upwards. There are only two values this can have: `Safe Mode` and `Beta Mode`. 
 
 Due to the VPN implementation on Android 5.0 and upwards, connecting to a hotspot with VPN running causes the devices connected to it to disconnect every hour.
