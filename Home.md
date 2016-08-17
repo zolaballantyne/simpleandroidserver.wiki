@@ -15,3 +15,8 @@ This Wiki explains what each parameter and field means in the Netloop VPN Androi
 - [Use Google DNS](https://github.com/zolaballantyne/simpleandroidserver/wiki/VPN-Client-Configuration#use-google-dns)
 - [Packet Transfer Interval](https://github.com/zolaballantyne/simpleandroidserver/wiki/VPN-Client-Configuration#packet-transfer-interval)
 - [Maximum Transmission Unit(MTU)](https://github.com/zolaballantyne/simpleandroidserver/wiki/VPN-Client-Configuration#maximum-transmission-unit-mtu)
+
+### Profile Management:
+- [Creating Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#creating-profiles)
+- [Sharing Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#sharing-profiles)
+- [Loading Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#loading-profiles)
