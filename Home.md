@@ -20,3 +20,8 @@ This Wiki explains what each parameter and field means in the Netloop VPN Androi
 - [Creating Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#creating-profiles)
 - [Sharing Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#sharing-profiles)
 - [Loading Profiles](https://github.com/zolaballantyne/simpleandroidserver/wiki/Profiles#loading-profiles)
+
+### Using Hotspot with VPN:
+- [How to Setup](https://github.com/zolaballantyne/simpleandroidserver/wiki/Using-the-VPN-with-Hotspot#how-to-use)
+- [Configuration](https://github.com/zolaballantyne/simpleandroidserver/wiki/Using-the-VPN-with-Hotspot#configuration)
+- [Hotspot Mode](https://github.com/zolaballantyne/simpleandroidserver/wiki/Using-the-VPN-with-Hotspot#hotspot-mode)
